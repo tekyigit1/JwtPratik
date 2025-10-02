@@ -1,0 +1,6 @@
+@JwtPratik_HostAddress = http://localhost:5072
+
+GET {{JwtPratik_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
